@@ -1,0 +1,11 @@
+1
+00:00:05,000 --> 00:00:02,000
+This cue ends before it starts (negative duration).
+
+2
+00:00:99,000 --> 00:01:02,000
+This cue has an invalid 99-second field.
+
+3
+00:01:03,000 --> 00:01:06,200
+Valid recovery cue after malformed blocks.

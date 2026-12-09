@@ -1,0 +1,21 @@
+{
+  "repository": "subtitle-validation-dataset",
+  "recommended_owner": "shortsyflow",
+  "visibility": "public",
+  "default_branch": "main",
+  "version": "1.1.0",
+  "license": "MIT",
+  "homepage": "https://shortsyflow.com/tools/subtitle-readability-checker",
+  "description": "MIT-licensed SRT, WebVTT, and YouTube SBV validation fixtures + Python/Node UAX #29 grapheme validators testing CPL/CPS limits, overlaps, UTF-8 BOM, HTML markup, RTL/CJK/Devanagari Unicode, and malformed timestamps.",
+  "topics": [
+    "subtitles",
+    "srt",
+    "webvtt",
+    "sbv",
+    "captions",
+    "accessibility",
+    "video-editing",
+    "dataset",
+    "validation"
+  ]
+}

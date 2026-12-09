@@ -1,0 +1,15 @@
+WEBVTT
+
+NOTE
+Multilingual Devanagari, Hinglish, and emoji WebVTT test fixture.
+
+STYLE
+::cue {
+  color: #ffffff;
+}
+
+00:00:00.000 --> 00:00:03.200 align:center line:78%
+नमस्ते creators — आज Shorts बनाओ 🎬
+
+00:00:03.300 --> 00:00:06.800 align:center line:78%
+Clear timing keeps viewers watching.

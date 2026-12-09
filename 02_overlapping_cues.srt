@@ -1,0 +1,11 @@
+1
+00:00:00,000 --> 00:00:03,200
+First speaker introduces the hook.
+
+2
+00:00:02,500 --> 00:00:05,800
+Second cue starts 700ms too early.
+
+3
+00:00:05,900 --> 00:00:08,500
+Third cue closes cleanly on beat.

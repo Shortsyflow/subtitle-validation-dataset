@@ -1,0 +1,73 @@
+{
+  "name": "shortsy-open-subtitle-validation-dataset",
+  "version": "1.1.0",
+  "license": "MIT",
+  "published_by": "Shortsy (https://shortsyflow.com)",
+  "tools": [
+    "https://shortsyflow.com/tools/srt-to-vtt-converter",
+    "https://shortsyflow.com/tools/subtitle-readability-checker",
+    "https://shortsyflow.com/tools/srt-subtitle-generator"
+  ],
+  "fixtures": [
+    {
+      "file": "01_over_cpl_cps.srt",
+      "format": "srt",
+      "expected_status": "flagged",
+      "description": "Triggers >42 CPL, >20 CPS, and >2 lines readability violations."
+    },
+    {
+      "file": "01_over_cpl_cps_fixed.srt",
+      "format": "srt",
+      "expected_status": "clean",
+      "description": "Corrected golden reference passing 42 CPL, 20 CPS, and max 2 lines."
+    },
+    {
+      "file": "02_overlapping_cues.srt",
+      "format": "srt",
+      "expected_status": "warning_overlap",
+      "description": "Cue 2 starts at 00:00:02,500 while Cue 1 ends at 00:00:03,200."
+    },
+    {
+      "file": "02_overlapping_cues_fixed.srt",
+      "format": "srt",
+      "expected_status": "clean",
+      "description": "Corrected monotonic non-overlapping reference."
+    },
+    {
+      "file": "03_unicode_devanagari_emoji.vtt",
+      "format": "vtt",
+      "expected_status": "clean",
+      "description": "WebVTT with NOTE/STYLE blocks, Devanagari + Hinglish text, emoji, and align/line settings."
+    },
+    {
+      "file": "04_malformed_bom_html_amp.srt",
+      "format": "srt",
+      "expected_status": "bom_and_html",
+      "description": "Leading UTF-8 BOM, inline italic/bold tags, and unescaped ampersand characters."
+    },
+    {
+      "file": "04_malformed_bom_html_amp_fixed.vtt",
+      "format": "vtt",
+      "expected_status": "clean",
+      "description": "Expected clean WebVTT conversion target for 04_malformed_bom_html_amp.srt."
+    },
+    {
+      "file": "05_youtube_sbv_sample.sbv",
+      "format": "sbv",
+      "expected_status": "legacy_format",
+      "description": "Legacy YouTube Studio .SBV caption fixture without '-->' arrows."
+    },
+    {
+      "file": "06_rtl_arabic_cjk_graphemes.vtt",
+      "format": "vtt",
+      "expected_status": "clean",
+      "description": "RTL Arabic, Japanese CJK, Korean Hangul, and emoji WebVTT cues verifying Unicode preservation."
+    },
+    {
+      "file": "07_malformed_timestamps_negative_duration.srt",
+      "format": "srt",
+      "expected_status": "flagged_timing",
+      "description": "Negative-duration cue (00:00:05 -> 00:00:02) and invalid 99-second timestamp followed by valid recovery cue."
+    }
+  ]
+}
